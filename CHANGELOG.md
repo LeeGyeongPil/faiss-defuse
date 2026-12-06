@@ -3,6 +3,11 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.2] - 2026-12-06
+
+### Changed
+- Docs: README install section leads with the PyPI `pip` / `uv` install lines; the git install is labelled as the development version.
+
 ## [0.1.1] - 2026-11-22
 
 ### Changed

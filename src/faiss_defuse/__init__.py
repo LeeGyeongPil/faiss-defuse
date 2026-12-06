@@ -23,7 +23,7 @@ from .errors import (
 )
 from .limits import Limits
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 
 __all__ = [
     "DefuseError",
