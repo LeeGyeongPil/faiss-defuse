@@ -44,10 +44,16 @@ faiss-defuse 는 대신 다섯 가지를 합니다.
 ## 설치
 
 ```bash
+pip install "faiss-defuse[langchain]"
+# 또는:
+uv add "faiss-defuse[langchain]"
+# 개발판(main) 설치:
 uv add "faiss-defuse[langchain] @ git+https://github.com/LeeGyeongPil/faiss-defuse"
-# 또는 clone 해서:
+# 개발판, clone 해서:
 git clone https://github.com/LeeGyeongPil/faiss-defuse && cd faiss-defuse && uv sync
 ```
+
+`scan`·`inspect`·`convert` 만 쓴다면 추가 항목 없이 `pip install faiss-defuse` 로 충분합니다.
 
 Python 3.11 이상. `scan`·`inspect`·`convert` 는 런타임 의존성이 없습니다. `[langchain]` 추가 항목은 `load_safe`·`save_safe`·top-k 검사를 위해 `langchain-community`, `langchain-core`, `faiss-cpu`, `numpy` 를 설치합니다. uv 가 없다면 `curl -LsSf https://astral.sh/uv/install.sh | sh` 로 설치하세요(최소 리눅스 이미지는 `git`, `curl` 도 필요).
 

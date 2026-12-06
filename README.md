@@ -44,10 +44,16 @@ A pickle is not data. It is a list of instructions for a small stack machine, an
 ## Install
 
 ```bash
+pip install "faiss-defuse[langchain]"
+# or:
+uv add "faiss-defuse[langchain]"
+# development version (main):
 uv add "faiss-defuse[langchain] @ git+https://github.com/LeeGyeongPil/faiss-defuse"
-# or, from a clone:
+# development version, from a clone:
 git clone https://github.com/LeeGyeongPil/faiss-defuse && cd faiss-defuse && uv sync
 ```
+
+If you only use `scan`, `inspect` and `convert`, `pip install faiss-defuse` without the extra is enough.
 
 Python 3.11 or newer. No runtime dependencies for `scan`, `inspect` and `convert`. The `[langchain]` extra adds `langchain-community`, `langchain-core`, `faiss-cpu` and `numpy` for `load_safe`, `save_safe` and the top-k check. Install uv with `curl -LsSf https://astral.sh/uv/install.sh | sh` if you do not have it (a minimal Linux image also needs `git` and `curl`).
 
